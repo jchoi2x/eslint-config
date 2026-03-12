@@ -1,4 +1,4 @@
-
+import { defineConfig } from 'eslint/config';
 import { cfWorkers } from "./cf-workers";
 import { reactLayers } from "./react";
 

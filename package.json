@@ -12,26 +12,79 @@
     "registry": "https://npm.pkg.github.com"
   },
   "exports": {
-    ".": "./index.js",
-    "./base": "./base.js",
-    "./typed": "./typed.js",
-    "./cf-workers": "./cf-workers.js",
-    "./cf-workers-react": "./cf-workers-react.js",
-    "./node": "./node.js"
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./base": {
+      "import": {
+        "types": "./dist/base.d.ts",
+        "default": "./dist/base.js"
+      },
+      "require": {
+        "types": "./dist/base.d.cts",
+        "default": "./dist/base.cjs"
+      }
+    },
+    "./typed": {
+      "import": {
+        "types": "./dist/typed.d.ts",
+        "default": "./dist/typed.js"
+      },
+      "require": {
+        "types": "./dist/typed.d.cts",
+        "default": "./dist/typed.cjs"
+      }
+    },
+    "./cf-workers": {
+      "import": {
+        "types": "./dist/cf-workers.d.ts",
+        "default": "./dist/cf-workers.js"
+      },
+      "require": {
+        "types": "./dist/cf-workers.d.cts",
+        "default": "./dist/cf-workers.cjs"
+      }
+    },
+    "./cf-workers-react": {
+      "import": {
+        "types": "./dist/cf-workers-react.d.ts",
+        "default": "./dist/cf-workers-react.js"
+      },
+      "require": {
+        "types": "./dist/cf-workers-react.d.cts",
+        "default": "./dist/cf-workers-react.cjs"
+      }
+    },
+    "./node": {
+      "import": {
+        "types": "./dist/node.d.ts",
+        "default": "./dist/node.js"
+      },
+      "require": {
+        "types": "./dist/node.d.cts",
+        "default": "./dist/node.cjs"
+      }
+    }
   },
   "files": [
-    "base.js",
-    "typed.js",
-    "cf-workers.js",
-    "cf-workers-react.js",
-    "node.js",
-    "react.js",
-    "README.md"
+    "dist"
   ],
   "keywords": [
     "eslint",
     "eslintconfig"
   ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit"
+  },
   "dependencies": {
     "@eslint/js": "^9.0.0",
     "eslint": "^9.0.0",
@@ -42,5 +95,10 @@
     "eslint-plugin-react-hooks": "^7.0.1",
     "typescript-eslint": "^8.57.0"
   },
-  "packageManager": "yarn@1.22.21+sha1.1959a18351b811cdeedbd484a8f86c3cc3bbaf72"
+  "packageManager": "yarn@1.22.21+sha1.1959a18351b811cdeedbd484a8f86c3cc3bbaf72",
+  "devDependencies": {
+    "@types/eslint": "^9.6.1",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3"
+  }
 }

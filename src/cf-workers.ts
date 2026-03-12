@@ -1,5 +1,5 @@
 import { defineConfig } from 'eslint/config';
-import { typed } from "./typed";
+import typed from "./typed";
 
 export const cfWorkers = defineConfig(
   ...typed,

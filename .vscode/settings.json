@@ -10,5 +10,6 @@
     "**/.env.development.local": true,
     "**/.env.test.local": true,
     "**/node_modules": true,
+    "**/dist": true,
   }
 }

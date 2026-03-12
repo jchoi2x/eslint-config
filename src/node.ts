@@ -1,6 +1,5 @@
 import tseslint from "typescript-eslint";
-
-import { typed } from "./typed";
+import typed from "./typed";
 
 export const node = tseslint.config(
   ...typed,

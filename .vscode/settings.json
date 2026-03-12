@@ -1,0 +1,14 @@
+{
+  "files.exclude": {
+    "**/.git": true,
+    "**/.svn": true,
+    "**/.hg": true,
+    "**/CVS": true,
+    "**/.DS_Store": true,
+    "**/.env": true,
+    "**/.env.local": true,
+    "**/.env.development.local": true,
+    "**/.env.test.local": true,
+    "**/node_modules": true,
+  }
+}

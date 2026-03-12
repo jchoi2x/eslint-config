@@ -1,0 +1,46 @@
+{
+  "name": "@jchoi2x/eslint-config",
+  "version": "0.1.1",
+  "type": "module",
+  "description": "Shared ESLint flat config",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jchoi2x/eslint-config.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./base": "./base.js",
+    "./typed": "./typed.js",
+    "./cf-workers": "./cf-workers.js",
+    "./cf-workers-react": "./cf-workers-react.js",
+    "./node": "./node.js"
+  },
+  "files": [
+    "base.js",
+    "typed.js",
+    "cf-workers.js",
+    "cf-workers-react.js",
+    "node.js",
+    "react.js",
+    "README.md"
+  ],
+  "keywords": [
+    "eslint",
+    "eslintconfig"
+  ],
+  "dependencies": {
+    "@eslint/js": "^9.0.0",
+    "eslint": "^9.0.0",
+    "eslint-config-prettier": "^10.0.0",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-import-newlines": "^1.4.0",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "typescript-eslint": "^8.57.0"
+  },
+  "packageManager": "yarn@1.22.21+sha1.1959a18351b811cdeedbd484a8f86c3cc3bbaf72"
+}

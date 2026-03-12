@@ -36,31 +36,3 @@ jobs:
         if: ${{ steps.release.outputs.release_created }}
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-```
-
-That's it. Every merge to `main` either **updates the open Release PR** or **publishes if the Release PR was just merged**.
-
-### 2. Use Conventional Commits on your PRs
-```
-feat: add retry logic        → minor bump
-fix: handle null user        → patch bump  
-feat!: new auth API          → major bump
-chore: update deps           → no bump, no Release PR update
-```
-
-`release-please` reads these and builds the changelog automatically.
-
-### 3. The Flow in Practice
-```
-You merge a feat: PR to main
-        ↓
-release-please opens (or updates) a PR titled:
-"chore(main): release 1.3.0"
-        ↓
-PR contains:
-  - package.json version bump
-  - CHANGELOG.md update
-        ↓
-You (or a teammate) review and merge that PR
-        ↓
-CI detects release_created → runs npm publish
